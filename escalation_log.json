@@ -1,0 +1,22 @@
+[
+    {
+        "ticket_id": "e58d1b6c",
+        "query": "What is the refund policy?",
+        "status": "Pending"
+    },
+    {
+        "ticket_id": "670d21c1",
+        "query": "What is the refund policy?",
+        "status": "Pending"
+    },
+    {
+        "ticket_id": "2f24b2c6",
+        "query": "What is the refund policy?",
+        "status": "Pending"
+    },
+    {
+        "ticket_id": "5d2bc565",
+        "query": "I want to report fraud",
+        "status": "Pending"
+    }
+]
